@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/47692711/171331297-39f2dbdd-0144-48e3-8ab8-2e5237bbc9ff.png)
 
 # Quick Reference Tips
-* The `Autoadvance to Next Clinic after Login checkbox` will move the `Clinic dropdown` down by one entry after pressing the `Login button`. This makes it easy to go from database to database without having to manually increment it to the next one each time. You can set the default at launch in the [Helper.ini file](https://github.com/JoshuaCMcMahon/Methasoft-Helper-Revised/wiki/Helper.ini-File).
+* The `Autoadvance to Next Clinic after Login checkbox` will move the `Clinic dropdown` down by one entry after pressing the `Login button`. This makes it easy to go from database to database without having to manually increment it to the next one each time. You can set the default state at launch in the [Helper.ini file](https://github.com/JoshuaCMcMahon/Methasoft-Helper-Revised/wiki/Helper.ini-File).
 * The `Username edit` and `Password edit` fields, if filled, will automatically enter those values into each instance of `Methasoft` that opens. These can be set to a default in the [Helper.ini file](https://github.com/JoshuaCMcMahon/Methasoft-Helper-Revised/wiki/Helper.ini-File).
 * The Clinic dropdown is the default control, which means as soon as Methasoft Helper is launched, you can immediately start typing the name of a database and it will begin to navigate to that entry.
 * Additionally, the `Login button` is the default for when the user presses the `Enter key`. This means you can type the name of a database and then press `Enter` when it is correct and that will trigger the `Login button`.
@@ -20,6 +20,9 @@ This is where the user selects the database they wish to login to. This list is 
 
 ### Progress Bar
 The thin, blue progress bar that spans the area underneath the Clinic dropdown shows the percentage of the list you're currently at. This can be helpful to show how much you've completed if you're progressing through a series of databases as you complete projects.
+
+### Autoadvance to Next Clinic after Login
+This checkbox will automatically move the `Clinic dropdown` down by one entry after pressing the `Login button`. This makes it easy to go from database to database without having to manually increment it to the next one each time. You can set the default state at launch in the [Helper.ini file](https://github.com/JoshuaCMcMahon/Methasoft-Helper-Revised/wiki/Helper.ini-File).
 
 ### Username & Password
 Here is where the user can type their Methasoft username and password. The username is always in all-caps for readability, and the password is protected such that you will not be able to read or copy it once it is typed.
